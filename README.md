@@ -1,1 +1,1 @@
-# projeto-gest-o-de-times
+# projeto-gestão-de-times
